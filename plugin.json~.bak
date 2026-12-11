@@ -1,0 +1,23 @@
+{
+  "name": "smart-pair-wrap",
+  "author": "HanNote",
+  "url": "",
+  "version": "0.2.0",
+  "minAppVersion": "3.9.0",
+  "backends": ["windows", "linux", "darwin"],
+  "frontends": ["desktop"],
+  "displayName": {
+    "default": "Ease Type",
+    "zh_CN": "便捷输入"
+  },
+  "description": {
+    "default": "Type smarter: wrap selections with paired brackets/quotes, press again for block references, and apply inline formats with a single key.",
+    "zh_CN": "更便捷的输入：选中文本按键包裹配对括号/引号，再按一次转为块引用，一键应用行级格式（代码/公式/高亮等）。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README.md"
+  },
+  "funding": {},
+  "keywords": ["wrap", "pair", "brackets", "quotes", "inline-format", "ease", "type"]
+}
